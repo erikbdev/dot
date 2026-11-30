@@ -8,4 +8,4 @@ vim.g.maplocalleader = ' '
 require('config.options')
 require('config.keymaps')
 require('config.plugins')
-vim.cmd.colorscheme('xcodedark')
+vim.cmd.colorscheme('xcodetheme')
